@@ -1,0 +1,532 @@
+{
+  "ترسناک": [
+    {
+      "artistName": "Gap Media",
+      "collectionName": "Scary Intelligence | هوش ترسناک",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/scary-intelligence-%D9%87%D9%88%D8%B4-%D8%AA%D8%B1%D8%B3%D9%86%D8%A7%DA%A9/id1812247724?uo=4",
+      "feedUrl": "https://feeds.transistor.fm/scary-intelligence",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/68/f7/4868f7b6-079d-b8cc-181a-3716f498971f/mza_7135919400903841533.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "H Omid",
+      "collectionName": "قصه های شنیدنی. خرس های توی رختخواب و شب توفانی و ترسناک",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%82%D8%B5%D9%87-%D9%87%D8%A7%DB%8C-%D8%B4%D9%86%DB%8C%D8%AF%D9%86%DB%8C-%D8%AE%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AA%D9%88%DB%8C-%D8%B1%D8%AE%D8%AA%D8%AE%D9%88%D8%A7%D8%A8-%D9%88-%D8%B4%D8%A8-%D8%AA%D9%88%D9%81%D8%A7%D9%86%DB%8C-%D9%88-%D8%AA%D8%B1%D8%B3%D9%86%D8%A7%DA%A9/id1546268079?uo=4",
+      "feedUrl": "https://anchor.fm/s/a7b35f4/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/e9/83/66/e9836657-bc08-ae70-1309-32f8b1e6b106/mza_1324345661110035166.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "سرگیجه",
+      "collectionName": "سرگیجه | Sargijeh",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%B3%D8%B1%DA%AF%DB%8C%D8%AC%D9%87-sargijeh/id1600008326?uo=4",
+      "feedUrl": "https://shenoto.net/service/api/feed/sargijeh",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/62/07/376207d9-cbdb-efd9-2e6c-f3ce51e86263/mza_6567261333297450632.png/600x600bb.jpg"
+    },
+    {
+      "artistName": "mahtab",
+      "collectionName": "کتابخوان",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D9%88%D8%A7%D9%86/id1798996788?uo=4",
+      "feedUrl": "https://anchor.fm/s/fabf4924/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7e/91/f6/7e91f66a-49e9-5720-4e68-b3f94d734750/mza_5762841996563505629.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Kaveh Eslahi",
+      "collectionName": "RadioNerd",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/radionerd/id1631312193?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/62b436586be5760012ba2d8c",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/36/38/1d/36381d08-3a8a-8f0e-0416-6eff73fc8411/mza_9451172474048605574.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Gap Cast",
+      "collectionName": "GapCast|گپ کست",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/gapcast-%DA%AF%D9%BE-%DA%A9%D8%B3%D8%AA/id1512025610?uo=4",
+      "feedUrl": "https://anchor.fm/s/ec86bb8/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/7a/a2/f7/7aa2f7e0-4c16-7574-caf8-2a60814b01d9/mza_14062002312252938048.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "mahsa",
+      "collectionName": "ماه کست",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%85%D8%A7%D9%87-%DA%A9%D8%B3%D8%AA/id1557942061?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/62419dac18cfc7001406870e",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/76/d6/8c/76d68c82-c81c-e89b-5ccf-6ba6c5a74e9c/mza_18176771920107515396.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "داستان",
+      "collectionName": "پادکستوری",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%D9%88%D8%B1%DB%8C/id1803115190?uo=4",
+      "feedUrl": "https://feeds.hubhopper.com/15f7ec051560ba6abe13d2f0c1ab94e9.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8d/fc/ec/8dfcec76-8739-7b4c-d88d-9a4cb1b7ab92/mza_6901327423052840823.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "BadTrip Podcast",
+      "collectionName": "BadTrip Podcast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/badtrip-podcast/id1677625198?uo=4",
+      "feedUrl": "https://anchor.fm/s/6623e3c4/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/a0/64/08/a06408b1-9d3b-2628-b228-d0adb5495a83/mza_3954687853644821785.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Mozhdeh Nazemi",
+      "collectionName": "RadioCrime پادکست جنایی رادیو کرایم",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/radiocrime-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%AC%D9%86%D8%A7%DB%8C%DB%8C-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%DA%A9%D8%B1%D8%A7%DB%8C%D9%85/id1755574496?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/6683f24d4cb273e461378fc6",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/1c/a0/131ca090-1d72-af0c-1bb1-d764b81034e3/mza_15242664298963849552.jpeg/600x600bb.jpg"
+    }
+  ],
+  "iranika": [
+    {
+      "artistName": "Yo Isasi",
+      "collectionName": "GOOD MORNING MENORCA con Yo Isasi",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/good-morning-menorca-con-yo-isasi/id1691299179?uo=4",
+      "feedUrl": "https://anchor.fm/s/e24a92f4/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/4d/c4/744dc451-5980-f3b4-60e3-60eecadff8cc/mza_369988420711522226.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Swami Padmanabha",
+      "collectionName": "2025 Swami Padmanabha",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/2025-swami-padmanabha/id1799245690?uo=4",
+      "feedUrl": "https://swamipadmanabha.com/vault/xml/podcast-25.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/ec/d5/c3ecd5a5-ea1d-aa54-ec6f-30396f9d9659/mza_1315054077246165405.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Stanford Iranian Studies Program",
+      "collectionName": "Stanford Iranian Studies Program",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/stanford-iranian-studies-program/id1852568186?uo=4",
+      "feedUrl": "https://feeds.captivate.fm/stanford-iranian-studies/",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b7/ee/cc/b7eeccbb-bfed-9d32-0386-dc4ed6583daa/mza_5071912422022890047.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Ananta Rupa Das and Isvara Das",
+      "collectionName": "Audio de los Vedas",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/audio-de-los-vedas/id1493076666?uo=4",
+      "feedUrl": "https://anchor.fm/s/11235760/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/75/f3/04/75f30420-b923-28a0-bfef-dcefa4161936/mza_5408472599249454630.jpg/600x600bb.jpg"
+    }
+  ],
+  "رادیو نیمه شب ترسناک": [],
+  "محاکات فلسفه هنر": [],
+  "ال کست": [
+    {
+      "artistName": "Shahin Khalilpour",
+      "collectionName": "Dast Cast دست کست",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/dast-cast-%D8%AF%D8%B3%D8%AA-%DA%A9%D8%B3%D8%AA/id1518420875?uo=4",
+      "feedUrl": "https://anchor.fm/s/211d23a8/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/76/4e/e4/764ee431-c5f7-6a75-b8cf-fa5cb33d768f/mza_686089308061420672.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "نوتری کست",
+      "collectionName": "نوتری کست | Nutri Cast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%86%D9%88%D8%AA%D8%B1%DB%8C-%DA%A9%D8%B3%D8%AA-nutri-cast/id1583286006?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/628f34ce1c3127001294f1c2",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/c9/6c/a1/c96ca195-e4a2-78ec-678f-f6b3b845fba4/mza_4600450213517105742.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Sanaz najd",
+      "collectionName": "جاب کست",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%AC%D8%A7%D8%A8-%DA%A9%D8%B3%D8%AA/id1523004552?uo=4",
+      "feedUrl": "https://anchor.fm/s/2b10f448/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/84/c7/dc/84c7dcf9-6d1b-978b-df6b-d392def29e62/mza_13255594367840276158.jpg/600x600bb.jpg"
+    }
+  ],
+  "فیکشن": [
+    {
+      "artistName": "Amin Ardani, Marzieh Sadeqi",
+      "collectionName": "پادکست فارسی فیکشن Fiction Podcast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-%D9%81%DB%8C%DA%A9%D8%B4%D9%86-fiction-podcast/id1471783534?uo=4",
+      "feedUrl": "https://player.rabt.space/p/7ccc590d-6968-4a69-b0b2-15d469a4dbe4.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/b7/2e/26b72efd-0355-ab79-f069-1eac39d0c994/mza_13281506877450802135.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Ammar Poursadegh",
+      "collectionName": "رادیو فیکشن",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D9%81%DB%8C%DA%A9%D8%B4%D9%86/id6814026646?uo=4",
+      "feedUrl": "https://rss.buzzsprout.com/2651958.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/97/e5/17/97e517a9-294e-038c-f8ec-25713e118b8e/mza_11729053637783387237.jpg/600x600bb.jpg"
+    }
+  ],
+  "آخرین شاهد": [
+    {
+      "artistName": "Mahdi Pourbaqi",
+      "collectionName": "پادکست جنایی آخرین شاهد",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%AC%D9%86%D8%A7%DB%8C%DB%8C-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B4%D8%A7%D9%87%D8%AF/id1618052863?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/624c50c3e227d40012651329",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/18/e2/ca/18e2ca1d-5187-e6d7-1360-7ee132cb1b81/mza_9557176801875045679.jpg/600x600bb.jpg"
+    }
+  ],
+  "نوار زرد": [
+    {
+      "artistName": "Navarezard",
+      "collectionName": "Navarezard|پادکست جنایی نوارِ زرد",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/navarezard-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%AC%D9%86%D8%A7%DB%8C%DB%8C-%D9%86%D9%88%D8%A7%D8%B1-%D8%B2%D8%B1%D8%AF/id1578559075?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/626ce50492829f00120e8192",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/c0/64/e7c06498-d514-559c-c4d2-b7587d099e7c/mza_1900805530312291643.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Navarezard",
+      "collectionName": "Navarezard|پادکست جنایی نوارِ زرد",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/navarezard-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%AC%D9%86%D8%A7%DB%8C%DB%8C-%D9%86%D9%88%D8%A7%D8%B1-%D8%B2%D8%B1%D8%AF/id1631883898?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/626ce50492829f00120e8192",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/8b/5c/c58b5c4b-8441-99c1-a653-03c3b01febf0/mza_17413316697535774957.jpeg/600x600bb.jpg"
+    }
+  ],
+  "ردپا": [
+    {
+      "artistName": "radepa",
+      "collectionName": "Radepa|پادکست جنایی ردپا",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/radepa-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%AC%D9%86%D8%A7%DB%8C%DB%8C-%D8%B1%D8%AF%D9%BE%D8%A7/id1775189709?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/669f91bfbdac21d2028a6835",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2f/c0/a3/2fc0a3d3-cd4d-84a8-b30b-dd77f244cb5b/mza_17590045334664721276.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "ردپا بازگشتی",
+      "collectionName": "اول",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%A7%D9%88%D9%84/id1520404178?uo=4",
+      "feedUrl": "https://anchor.fm/s/285f0668/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/91/56/27/9156273d-20ca-11c3-65e2-0a4f7bc3d8e9/mza_3351248702365553947.jpg/600x600bb.jpg"
+    }
+  ],
+  "کرایم تایم": [
+    {
+      "artistName": "room 13",
+      "collectionName": "CRIME TIME I کرایم تایم",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/crime-time-i-%DA%A9%D8%B1%D8%A7%DB%8C%D9%85-%D8%AA%D8%A7%DB%8C%D9%85/id1718631655?uo=4",
+      "feedUrl": "https://www.spreaker.com/show/6531009/episodes/feed",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/23/26/602326ad-adaa-8264-5bb0-cfd25ea039ae/mza_4311068293462452097.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "room 13",
+      "collectionName": "CRIME TIME I کرایم تایم",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/crime-time-i-%DA%A9%D8%B1%D8%A7%DB%8C%D9%85-%D8%AA%D8%A7%DB%8C%D9%85/id1798749637?uo=4",
+      "feedUrl": "https://www.spreaker.com/show/6531009/episodes/feed",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bf/1c/5e/bf1c5ebd-5eff-d08e-d25b-75c86d3d35a4/mza_6219443414841323644.jpg/600x600bb.jpg"
+    }
+  ],
+  "بوم": [
+    {
+      "artistName": "Mehdi Abbasi",
+      "collectionName": "پادکست بوم",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%A8%D9%88%D9%85/id1435212577?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/6245a395107b39001354b39c",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/66/79/40667947-b1bf-0b6e-944b-58ddf71a0955/mza_9755759334579660890.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "کتابخانه بوم",
+      "collectionName": "قصه‌های بوم ما",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%82%D8%B5%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%D9%88%D9%85-%D9%85%D8%A7/id1539637046?uo=4",
+      "feedUrl": "https://shenoto.net/service/api/feed/Boomema",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/2a/1e/06/2a1e0678-ae34-a214-3932-9c14557af518/mza_17034517967206502667.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Mouzhaan",
+      "collectionName": "Barin Boom | برین بوم",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/barin-boom-%D8%A8%D8%B1%DB%8C%D9%86-%D8%A8%D9%88%D9%85/id1500569045?uo=4",
+      "feedUrl": "http://rss.castbox.fm/everest/107bd510c41c406ca5694aec86b44603.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/f8/ab/93/f8ab9382-9ccc-70df-108d-015234d81af0/mza_17378461934324411099.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "زیست بوم واحدهای خلاق",
+      "collectionName": "Radio Khalagh | رادیو خلاق",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/radio-khalagh-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AE%D9%84%D8%A7%D9%82/id1460156697?uo=4",
+      "feedUrl": "https://anchor.fm/s/a897d08/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/05/d6/b205d66a-0c7b-8358-867c-ba72b9cdbefa/mza_6373953299726342284.jpg/600x600bb.jpg"
+    }
+  ],
+  "لوگوس": [
+    {
+      "artistName": "Hamed Ghadiri",
+      "collectionName": "Logos",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logos/id1415397360?uo=4",
+      "feedUrl": "https://feed.podbean.com/hamed0ghadiri/feed.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/c5/4b/8b/c54b8b7e-130f-5504-d0f1-4f9208afa182/mza_626119002981460873.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Logos Baptist Church",
+      "collectionName": "Logos Baptist Church",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logos-baptist-church/id1678593367?uo=4",
+      "feedUrl": "https://anchor.fm/s/dd2d27a0/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/6a/f9/a06af9f9-8748-f653-358c-25b671879b25/mza_15644644349840478107.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Rooted in Logos",
+      "collectionName": "Rooted in Logos",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/rooted-in-logos/id1569810142?uo=4",
+      "feedUrl": "https://api.riverside.fm/hosting/PF9oNSwJ.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d2/28/43/d228431c-3c71-4730-bd23-cfe69ab280da/mza_14806697392128904481.png/600x600bb.jpg"
+    },
+    {
+      "artistName": "Logos",
+      "collectionName": "Logos Podcast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logos-podcast/id1663411068?uo=4",
+      "feedUrl": "https://rss.buzzsprout.com/2110108.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/21/62/1d/21621dca-4c09-900b-6f48-32f9524a4027/mza_9196521120513726513.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Church of the Eternal Logos",
+      "collectionName": "The Logos Podcast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/the-logos-podcast/id1551430814?uo=4",
+      "feedUrl": "https://www.spreaker.com/show/4760780/episodes/feed",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b5/2e/df/b52edfe7-63b2-033c-c827-63c292ca2dc0/mza_8126620834998813478.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Presented by Logos",
+      "collectionName": "Logos Live",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logos-live/id1799023178?uo=4",
+      "feedUrl": "https://anchor.fm/s/ef64eca0/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/68/a1/1268a17c-baa2-9977-8f33-6f3fd02d9d26/mza_17969575423391570205.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Logos Radio Network",
+      "collectionName": "Rule Of Law – Logos Radio Network",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/rule-of-law-logos-radio-network/id406440620?uo=4",
+      "feedUrl": "https://feeds.feedburner.com/ruleoflawradio",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts4/v4/e5/7c/a0/e57ca02d-e2cd-3d91-6b45-5143acad80c5/mza_6781425998269348866.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Logos Teacher Training",
+      "collectionName": "Logos Teacher Training Podcast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logos-teacher-training-podcast/id1886575803?uo=4",
+      "feedUrl": "https://media.rss.com/logos-teacher-training-podcast/feed.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8e/df/10/8edf10cb-20cb-26da-7928-f38562379d0f/mza_16044481344689740368.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Logos and Machine",
+      "collectionName": "Logos and Machine",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logos-and-machine/id6804302556?uo=4",
+      "feedUrl": "https://anchor.fm/s/1165b2568/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/e5/c4/31/e5c431d2-44a8-b0fe-bc5a-001b5cab9409/d66ffbee-19a0-4234-8442-a46d3c30f55e.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Logos Research Associates",
+      "collectionName": "Science and the Bible with Logos Research Associates",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/science-and-the-bible-with-logos-research-associates/id6795987818?uo=4",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5e27a451-e6e6-4c51-aa03-a7370003783c/58440b3c-7dd0-42c2-baf6-b46d00ec2ade/61a2b3ad-16dd-4199-adb0-b46d00ec2f7e/podcast.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d1/6a/00/d16a006e-a4ca-4b21-a3b6-0fd64ab80e25/mza_7657502825993037078.jpg/600x600bb.jpg"
+    }
+  ],
+  "خرمکست": [
+    {
+      "artistName": "Mona Momenzadeh",
+      "collectionName": "پادکست فارسی خرمکست-KharmaCast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-%D8%AE%D8%B1%D9%85%DA%A9%D8%B3%D8%AA-kharmacast/id1512602982?uo=4",
+      "feedUrl": "https://feeds.redcircle.com/b30b5f4f-5f00-4fb2-a6f8-766129c0eff2",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/4c/24/e8/4c24e83f-6a28-f0cc-ad01-b00ab0a95e9d/mza_14117545126599564016.jpg/600x600bb.jpg"
+    }
+  ],
+  "محاکات": [
+    {
+      "artistName": "mohakat podcast",
+      "collectionName": "Mohakat | محاکات",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/mohakat-%D9%85%D8%AD%D8%A7%DA%A9%D8%A7%D8%AA/id1516168317?uo=4",
+      "feedUrl": "https://anchor.fm/s/22e59e40/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/2b/94/80/2b9480f0-dada-bd2d-60ff-37fc5a72ebac/mza_10293702036565700928.jpg/600x600bb.jpg"
+    }
+  ],
+  "پادکست شک": [
+    {
+      "artistName": "احسان",
+      "collectionName": "پادکست شک",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%B4%DA%A9/id1847170622?uo=4",
+      "feedUrl": "https://anchor.fm/s/10aa6fc9c/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d9/e9/f2/d9e9f230-7f85-bb4a-8132-a721cdeb8c4d/mza_9448532058998200645.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Ali Rezaiinia",
+      "collectionName": "Noghteye Shak | پادکست نقطه‌ی شک",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/noghteye-shak-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D9%86%D9%82%D8%B7%D9%87-%DB%8C-%D8%B4%DA%A9/id1875550709?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/69871baed4e01f1069177f66",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/87/2c/f0/872cf084-dbfb-eedf-2263-6b7616f9d04a/mza_4889742130855954907.jpeg/600x600bb.jpg"
+    }
+  ],
+  "ساعت صفر": [
+    {
+      "artistName": "Amin Matin",
+      "collectionName": "Saate Sefr Podcast | پادکست ساعت صفر",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/saate-sefr-podcast-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%B5%D9%81%D8%B1/id1481780227?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/64e7263458387d00112951af",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/56/17/c0/5617c05f-758e-3f49-95e1-a2dfe0b80b49/mza_9358555099459355541.jpg/600x600bb.jpg"
+    }
+  ],
+  "ایرانیکا": [
+    {
+      "artistName": "سیما قدمیاری",
+      "collectionName": "هنایام | hanayam",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%87%D9%86%D8%A7%DB%8C%D8%A7%D9%85-hanayam/id1797808594?uo=4",
+      "feedUrl": "https://shenoto.net/service/api/feed/hanayam-podcast",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/05/3b/ea053bf0-ddf3-c48a-b062-209b28b4e27d/mza_5854023893216050618.png/600x600bb.jpg"
+    },
+    {
+      "artistName": "ایران اینترنشنال",
+      "collectionName": "گفت‌وگوی ویژه - Special Interview",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88%DB%8C-%D9%88%DB%8C%DA%98%D9%87-special-interview/id1862759492?uo=4",
+      "feedUrl": "https://www.spreaker.com/show/5438886/episodes/feed",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/3d/74/653d7428-7dee-d97d-6fb6-e3280e745c67/mza_12128731753303184794.jpg/600x600bb.jpg"
+    }
+  ],
+  "رادیو نیمه شب": [
+    {
+      "artistName": "رضا صفوی",
+      "collectionName": "رادیو جاده | داستان و نمایش های صوتی",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AC%D8%A7%D8%AF%D9%87-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C/id1612857031?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/662d894339226200139abd60",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b3/20/86/b320862e-2b56-336e-3ca9-ad1d1478149f/mza_8035411255635329776.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Ahmad Fayaz  | احمد فیاض",
+      "collectionName": "رادیو هیچ با احمد فیاض | Radio Hich with Ahmad Fayaz",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D9%87%DB%8C%DA%86-%D8%A8%D8%A7-%D8%A7%D8%AD%D9%85%D8%AF-%D9%81%DB%8C%D8%A7%D8%B6-radio-hich-with-ahmad-fayaz/id1585761076?uo=4",
+      "feedUrl": "http://rss.castbox.fm/everest/89e070da42eb41c3b370b00c0290cc98.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/40/c5/64/40c56488-d433-8464-c008-dacea77d231e/mza_9399740931947896296.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Ahmad Fayaz  | احمد فیاض",
+      "collectionName": "رادیو هیچ با احمد فیاض | Radio Hich with Ahmad Fayaz",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D9%87%DB%8C%DA%86-%D8%A8%D8%A7-%D8%A7%D8%AD%D9%85%D8%AF-%D9%81%DB%8C%D8%A7%D8%B6-radio-hich-with-ahmad-fayaz/id1628261147?uo=4",
+      "feedUrl": "http://rss.castbox.fm/everest/89e070da42eb41c3b370b00c0290cc98.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/08/8e/53/088e5321-6eec-d65e-98b6-505c87a44249/mza_15913627924920422816.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "RADIOKHAAN",
+      "collectionName": "Radio Khaan | رادیو خوان",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/radio-khaan-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AE%D9%88%D8%A7%D9%86/id1548104089?uo=4",
+      "feedUrl": "https://anchor.fm/s/47282aac/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/47/5d/c3/475dc389-d9cb-0d5c-5e50-29ce08de3073/mza_6396621909745288838.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "احمد فیاض",
+      "collectionName": "Radio Hich | رادیو هیچ",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/radio-hich-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D9%87%DB%8C%DA%86/id1767098594?uo=4",
+      "feedUrl": "https://www.spreaker.com/show/6618849/episodes/feed",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/02/75/1b02750e-8c5e-ab83-3332-a4161e0c5d49/mza_17755728346966107923.jpg/600x600bb.jpg"
+    }
+  ],
+  "مانیاک": [],
+  "بعد صفر": [
+    {
+      "artistName": "Bane Productions",
+      "collectionName": "اليوم التالي بعد السباق",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%A7%D9%84%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D9%82/id1883401174?uo=4",
+      "feedUrl": "https://anchor.fm/s/10fe8c99c/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/71/7f/2b717fbb-edad-a63d-ae45-21415c0d0219/mza_8973005942517186102.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Atheer ~ أثير",
+      "collectionName": "بعد أمس",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%A8%D8%B9%D8%AF-%D8%A3%D9%85%D8%B3/id1488245340?uo=4",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/9c074afa-3313-47e8-b802-a9f900789975/e54931fc-28a8-4b63-85fa-ab05007b29a8/13f1f6de-b3cf-436f-adce-ab0500824437/podcast.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/04/35/c5/0435c593-0b1e-cac2-2da4-153468585065/mza_5466649657650283383.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Sky News Arabia سكاي نيوز عربية",
+      "collectionName": "صفر كربون",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%B5%D9%81%D8%B1-%D9%83%D8%B1%D8%A8%D9%88%D9%86/id1630367918?uo=4",
+      "feedUrl": "https://www.spreaker.com/show/5597735/episodes/feed",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/41/fc/8f41fc49-be40-0b7f-bfb1-d8d842127f74/mza_13495009188984428464.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Step News Agency",
+      "collectionName": "Step News Agency - وكالة ستيب نيوز",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/step-news-agency-%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%B3%D8%AA%D9%8A%D8%A8-%D9%86%D9%8A%D9%88%D8%B2/id1734594877?uo=4",
+      "feedUrl": "https://anchor.fm/s/ed2f2cfc/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/9a/8d/3e9a8d5a-831b-3121-ded6-c873fb8255b1/mza_8878274026184075588.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "ثقافة هندسية",
+      "collectionName": "بودكاست ثقافة هندسية - قد سألت نفسك كيف تنتج الكهرباء؟",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA-%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D9%82%D8%AF-%D8%B3%D8%A3%D9%84%D8%AA-%D9%86%D9%81%D8%B3%D9%83-%D9%83%D9%8A%D9%81-%D8%AA%D9%86%D8%AA%D8%AC-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1/id1505808404?uo=4",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:801950221/sounds.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/bd/d5/8a/bdd58a4b-fab2-857a-f492-9fba5204e742/mza_2720748452254488109.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Salafy Ink",
+      "collectionName": "Salafy Ink",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/salafy-ink/id1607942490?uo=4",
+      "feedUrl": "https://anchor.fm/s/7fb82354/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/b3/d6/9d/b3d69d7f-4c73-df60-b76e-de90884d21ac/mza_15643688217015039614.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Albaseerah",
+      "collectionName": "Albaseerah Podcasts",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/albaseerah-podcasts/id1239598572?uo=4",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:45338383/sounds.rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/c8/ee/29/c8ee29e0-893a-031b-e565-74c492bab717/mza_17410442236673877632.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Dr. Richard Sadaka",
+      "collectionName": "First Baptist Bible Church of Beirut",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/first-baptist-bible-church-of-beirut/id1347898421?uo=4",
+      "feedUrl": "https://www.sermonaudio.com/rss_source.asp?sourceid=beirut-baptist",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5b/bc/55/5bbc5533-a915-88f9-c145-a57388dafe3a/mza_18020603151685944760.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "EveryDay Sunnah",
+      "collectionName": "EveryDay Sunnah",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/everyday-sunnah/id1526899017?uo=4",
+      "feedUrl": "https://anchor.fm/s/300eb110/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e9/8f/25/e98f25e3-18d8-2b2e-9170-c98271bb300e/mza_17795869360926221682.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Prophetic Guidance",
+      "collectionName": "Logical Progression (LP) - logicalprogression",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/logical-progression-lp-logicalprogression/id1006051665?uo=4",
+      "feedUrl": "https://api3.propheticguidance.online/v1/podcast/1",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/f1/4f/a8/f14fa808-6bf5-7689-853d-f6fd3dd61e16/mza_7645767601859591777.jpg/600x600bb.jpg"
+    }
+  ],
+  "فوتبال لب": [
+    {
+      "artistName": "Football Lab Podcast",
+      "collectionName": "پادکست فوتبال لب",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%84%D8%A8/id1442796343?uo=4",
+      "feedUrl": "https://podkadeh.com/podcastxml/footballlab.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/97/04/0a/97040ab9-37d8-e05d-02b5-0180ef232bcc/mza_12116091545314141850.jpg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Football Lab Podcast",
+      "collectionName": "پادکست فوتبال لب",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%84%D8%A8/id1679811321?uo=4",
+      "feedUrl": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/22/3e/be223e30-c039-6fd0-84c9-7be6f07b9752/mza_5120342797719298744.jpg/600x600bb.jpg"
+    }
+  ],
+  "ورزشگاه فوتبال": [
+    {
+      "artistName": "رسول مجیدی",
+      "collectionName": "پادکست فارسی ورزشگاه فوتبال",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84/id1496877505?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/627ec6b71dfda000136e2448",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/bb/e1/1abbe103-d92a-ee46-e931-1809de612502/mza_6137806055838265895.jpeg/600x600bb.jpg"
+    }
+  ],
+  "اوتسایدرز": [
+    {
+      "artistName": "Podcast",
+      "collectionName": "اوتسایدرز",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/%D8%A7%D9%88%D8%AA%D8%B3%D8%A7%DB%8C%D8%AF%D8%B1%D8%B2/id1511288528?uo=4",
+      "feedUrl": "https://shenoto.net/service/api/feed/Outsiders",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/53/b3/ef/53b3eff5-3182-bb69-6440-1ba261baf93a/mza_15943673220424002077.jpg/600x600bb.jpg"
+    }
+  ],
+  "پسینگ شات": [
+    {
+      "artistName": "pshotmag",
+      "collectionName": "PShotMag | پسینگ‌شات",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/pshotmag-%D9%BE%D8%B3%DB%8C%D9%86%DA%AF-%D8%B4%D8%A7%D8%AA/id1606300109?uo=4",
+      "feedUrl": "https://anchor.fm/s/7ae203f4/podcast/rss",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/5f/ff/9e/5fff9e76-e82d-eb69-7223-0327f418cce7/mza_14349178891455561537.jpg/600x600bb.jpg"
+    }
+  ],
+  "فیت کست": [
+    {
+      "artistName": "Hassan Mousavi",
+      "collectionName": "Fit Cast | فیت‌ کست",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/fit-cast-%D9%81%DB%8C%D8%AA-%DA%A9%D8%B3%D8%AA/id1620843707?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/625fcb845ebac0001500709c",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/82/48/ce8248e3-1a5e-6932-2677-ae526315d9f0/mza_12580618322910224273.jpeg/600x600bb.jpg"
+    },
+    {
+      "artistName": "Hassan Mousavi",
+      "collectionName": "Fit Cast | فیت‌ کست",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/fit-cast-%D9%81%DB%8C%D8%AA-%DA%A9%D8%B3%D8%AA/id1562942043?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/625fcb845ebac0001500709c",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/67/65/de676565-3527-cb76-44ad-c51735fe423f/mza_15905368991838406938.jpeg/600x600bb.jpg"
+    }
+  ]
+}

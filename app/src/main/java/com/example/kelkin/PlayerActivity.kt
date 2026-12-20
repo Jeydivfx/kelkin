@@ -62,6 +62,10 @@ class PlayerActivity : AppCompatActivity() {
     private var fullscreenWebView: View? = null
     private var fullscreenWebCallback: WebChromeClient.CustomViewCallback? = null
     private var mobileCloseAction: View? = null
+    private val mediaServer by lazy { MediaServerSettings(this) }
+    private val subtitleLibrary by lazy { ServerSubtitleLibrary(this) }
+    private var subtitlePicker: androidx.appcompat.app.AlertDialog? = null
+    private var sharedSubtitleJob: Job? = null
     private val history by lazy { WatchHistory(this) }
     private val card by lazy { runCatching { Gson().fromJson(intent.getStringExtra("movie_json"), Movie::class.java) }.getOrNull() }
 
@@ -165,11 +169,14 @@ class PlayerActivity : AppCompatActivity() {
     }
     private fun play(url: String, position: Long = 0L, resetAttempts: Boolean = true) {
         if (released || stopped) return
+        sharedSubtitleJob?.cancel()
+        subtitlePicker?.dismiss(); subtitlePicker = null
         if (fullscreenWebView != null) hideWebFullscreen()
         retryJob?.cancel(); connectionJob?.cancel()
         generation++
         if (resetAttempts) attempts = 0
-        currentUrl = url.trim()
+        // Resolve on every playback attempt, not while reading/writing the catalog.
+        currentUrl = mediaServer.resolve(url.trim())
         if (!StreamUrls.isValid(currentUrl)) { showError("لینک پخش معتبر نیست؛ سورس دیگری انتخاب کنید."); return }
         platform = StreamUrls.platform(currentUrl)
         hideStatus()
@@ -196,7 +203,7 @@ class PlayerActivity : AppCompatActivity() {
             parameters = buildUponParameters().setPreferredAudioLanguages("fa", "en").setPreferredTextLanguages("fa", "en").setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true).build()
         }
         val native = ExoPlayer.Builder(this).setTrackSelector(selector)
-            .setMediaSourceFactory(DefaultMediaSourceFactory(dataSource)).build()
+            .setMediaSourceFactory(DefaultMediaSourceFactory(androidx.media3.datasource.DefaultDataSource.Factory(this, dataSource))).build()
         player = native
         session = MediaSession.Builder(this, native).build()
         native.setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MOVIE).build(), true)
@@ -213,7 +220,31 @@ class PlayerActivity : AppCompatActivity() {
         playerView.useController = !live || !BuildConfig.IS_TV
         playerView.setShowBuffering(PlayerView.SHOW_BUFFERING_WHEN_PLAYING)
         if (!live) {
+            if (BuildConfig.IS_TV) {
+                playerView.findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.setOnClickListener {
+                    showTvPlaybackSettings(it, playerView, native) { native === player && !released }
+                }
+            }
             playerView.setShowSubtitleButton(true)
+            playerView.setControllerVisibilityListener(PlayerView.ControllerVisibilityListener { visibility ->
+                if (visibility == View.VISIBLE) playerView.post {
+                    if (native === player && !released) {
+                        playerView.findViewById<View>(androidx.media3.ui.R.id.exo_subtitle)?.apply { isEnabled = true; alpha = 1f }
+                    }
+                }
+            })
+            playerView.findViewById<View>(androidx.media3.ui.R.id.exo_subtitle)?.setOnClickListener { anchor ->
+                val registered = registeredSubtitleUrl()
+                showTvSubtitleTracks(anchor, playerView, native, { native === player && !released },
+                    registeredSubtitle = if (registered.isBlank()) null else ({ loadRegisteredSubtitle(native, registered) })) {
+                    val movieUrl = currentUrl
+                    subtitlePicker?.dismiss()
+                    subtitlePicker = showServerSubtitlePicker(this, lifecycleScope, subtitleLibrary, movieUrl,
+                        { native === player && !released && currentUrl == movieUrl }) { file ->
+                        attachServerSubtitle(native, file)
+                    }
+                }
+            }
             playerView.controllerShowTimeoutMs = 5000
             val preferences = getSharedPreferences("subtitle_prefs", MODE_PRIVATE)
             val color = when (preferences.getInt("sub_color_index", 0)) { 1 -> android.graphics.Color.WHITE; 2 -> android.graphics.Color.GREEN; else -> android.graphics.Color.YELLOW }
@@ -225,11 +256,28 @@ class PlayerActivity : AppCompatActivity() {
         }
         val token = generation
         native.addListener(object : Player.Listener {
+            override fun onEvents(player: Player, events: Player.Events) {
+                if (native !== this@PlayerActivity.player || released || live) return
+                // CC must also be usable when the video has no embedded subtitle tracks.
+                playerView.findViewById<View>(androidx.media3.ui.R.id.exo_subtitle)?.apply { isEnabled = true; alpha = 1f }
+            }
+            override fun onTracksChanged(tracks: Tracks) {
+                if (native !== player || released || !pendingServerSubtitle) return
+                for (group in tracks.groups.filter { it.type == C.TRACK_TYPE_TEXT }) {
+                    val index = (0 until group.length).firstOrNull { group.getTrackFormat(it).id == SERVER_SUBTITLE_ID } ?: continue
+                    pendingServerSubtitle = false
+                    native.trackSelectionParameters = native.trackSelectionParameters.buildUpon()
+                        .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, false)
+                        .setOverrideForType(TrackSelectionOverride(group.mediaTrackGroup, listOf(index))).build()
+                    break
+                }
+            }
             override fun onTrackSelectionParametersChanged(parameters: androidx.media3.common.TrackSelectionParameters) {
                 if (native !== player || released) return
                 val normalized = com.example.kelkin.utils.normalizeSubtitleSelection(parameters)
                 if (normalized != parameters) native.trackSelectionParameters = normalized
                 if (normalized.disabledTrackTypes.contains(C.TRACK_TYPE_TEXT)) {
+                    pendingServerSubtitle = false
                     playerView.subtitleView?.setCues(emptyList())
                 }
             }
@@ -262,12 +310,55 @@ class PlayerActivity : AppCompatActivity() {
                 if (native === player && !stopped) resumePlayback = native.playWhenReady
             }
         })
-        native.setMediaItem(MediaItem.fromUri(currentUrl))
+        pendingServerSubtitle = false
+        val item = MediaItem.fromUri(currentUrl)
+        val savedSubtitle = if (!live) subtitleLibrary.selectedFile(currentUrl) else null
+        native.setMediaItem(if (savedSubtitle != null) withServerSubtitle(item, savedSubtitle) else item)
         if (!live && position > 0) native.seekTo(position)
         native.prepare(); native.playWhenReady = playing
         watchConnection(token)
         if (live) binding.root.requestFocus() else playerView.requestFocus()
     }
+    private var pendingServerSubtitle = false
+    private fun registeredSubtitleUrl(): String {
+        val movie = card ?: return ""
+        if (movie.contentType != "movie" || live) return ""
+        val latest = model.moviesList.value.orEmpty().firstOrNull {
+            if (movie.remoteKey.isNotBlank()) it.remoteKey == movie.remoteKey else it.identity() == movie.identity()
+        }
+        return (latest ?: movie).subtitleUrl.orEmpty()
+    }
+    private fun loadRegisteredSubtitle(native: ExoPlayer, url: String) {
+        if (sharedSubtitleJob?.isActive == true) return
+        val movieUrl = currentUrl
+        Toast.makeText(this, "در حال دریافت زیرنویس فارسی…", Toast.LENGTH_SHORT).show()
+        sharedSubtitleJob = lifecycleScope.launch {
+            try {
+                val resolved = mediaServer.resolve(url)
+                val file = subtitleLibrary.download(ServerSubtitleEntry("فارسی", resolved, false), movieUrl)
+                if (native === player && !released && currentUrl == movieUrl) attachServerSubtitle(native, file)
+            } catch (e: CancellationException) { throw e }
+            catch (_: Exception) {
+                if (!released) Toast.makeText(this@PlayerActivity, "زیرنویس دریافت نشد؛ اتصال و فایل SRT با کدگذاری UTF-8 را بررسی کنید", Toast.LENGTH_LONG).show()
+            }
+        }
+    }
+    private fun attachServerSubtitle(native: ExoPlayer, file: java.io.File) {
+        val positionNow = native.currentPosition
+        val wasPlaying = native.playWhenReady
+        pendingServerSubtitle = true
+        native.trackSelectionParameters = native.trackSelectionParameters.buildUpon()
+            .clearOverridesOfType(C.TRACK_TYPE_TEXT).setIgnoredTextSelectionFlags(0)
+            .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, false).build()
+        native.setMediaItem(withServerSubtitle(native.currentMediaItem ?: MediaItem.fromUri(currentUrl), file), positionNow)
+        native.prepare()
+        native.playWhenReady = wasPlaying
+    }
+    private fun withServerSubtitle(item: MediaItem, file: java.io.File): MediaItem = item.buildUpon()
+        .setSubtitleConfigurations(listOf(MediaItem.SubtitleConfiguration.Builder(android.net.Uri.fromFile(file))
+            .setId(SERVER_SUBTITLE_ID).setMimeType(MimeTypes.APPLICATION_SUBRIP).setLanguage("fa")
+            .setLabel("از سرور").setSelectionFlags(C.SELECTION_FLAG_DEFAULT).build())).build()
+
     private fun applyNeutralPlayerFocus(playerView: PlayerView) {
         // Retain the platform indicator and icon artwork; use the same neutral color on OK and focus.
         val indicatorColors = android.content.res.ColorStateList(
@@ -571,6 +662,8 @@ class PlayerActivity : AppCompatActivity() {
         checkpointJob = lifecycleScope.launch { while (isActive) { delay(5000); checkpoint() } }
     }
     override fun onDestroy() {
+        sharedSubtitleJob?.cancel()
+        subtitlePicker?.dismiss(); subtitlePicker = null
         hideWebFullscreen()
         released = true
         generation++
@@ -583,3 +676,5 @@ class PlayerActivity : AppCompatActivity() {
         super.onDestroy()
     }
 }
+
+private const val SERVER_SUBTITLE_ID = "kelkin-server-subtitle"

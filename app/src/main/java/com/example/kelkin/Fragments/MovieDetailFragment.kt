@@ -88,16 +88,16 @@ class MovieDetailFragment : Fragment(R.layout.fragment_movie_detail) {
             val emptyIcon = if (com.example.kelkin.BuildConfig.IS_TV) R.drawable.ic_detail_add else R.drawable.ic_bookmark
             val savedIcon = if (com.example.kelkin.BuildConfig.IS_TV) R.drawable.ic_detail_added else R.drawable.ic_bookmark_filled
             btnBookmark.setIconResource(if (viewModel.isInMyList(movie)) savedIcon else emptyIcon)
-            if (com.example.kelkin.BuildConfig.IS_TV) btnBookmark.text = if (viewModel.isInMyList(movie)) "حذف از لیست" else "افزودن به لیست"
+            if (com.example.kelkin.BuildConfig.IS_TV) btnBookmark.text = if (viewModel.isInMyList(movie)) "در لیست" else "لیست من"
             btnBookmark.setOnClickListener {
                 if (viewModel.isInMyList(movie)) {
                     viewModel.removeFromMyList(movie)
                     btnBookmark.setIconResource(emptyIcon)
-                    if (com.example.kelkin.BuildConfig.IS_TV) btnBookmark.text = "افزودن به لیست"
+                    if (com.example.kelkin.BuildConfig.IS_TV) btnBookmark.text = "لیست من"
                 } else {
                     viewModel.addToMyList(movie)
                     btnBookmark.setIconResource(savedIcon)
-                    if (com.example.kelkin.BuildConfig.IS_TV) btnBookmark.text = "حذف از لیست"
+                    if (com.example.kelkin.BuildConfig.IS_TV) btnBookmark.text = "در لیست"
                 }
             }
 

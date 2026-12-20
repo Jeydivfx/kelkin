@@ -1,0 +1,14 @@
+<resources>
+    <string name="tv_audio_tracks">انتخاب صدا</string>
+    <string name="tv_playback_speed">سرعت پخش</string>
+    <string name="tv_no_audio_tracks">هنوز ترک صدایی برای این منبع پیدا نشده است.</string>
+    <string name="tv_audio_track_number">ترک صدا %1$d</string>
+    <string name="tv_audio_unsupported_label">%1$s · پشتیبانی نمی‌شود</string>
+    <string name="tv_audio_unavailable">این ترک صدا روی این دستگاه یا منبع قابل انتخاب نیست.</string>
+    <string name="tv_audio_auto">خودکار</string>
+    <string name="tv_audio_auto_current">خودکار (%1$s)</string>
+    <string name="tv_subtitle_none">بدون زیرنویس</string>
+    <string name="tv_subtitle_track_number">زیرنویس %1$d</string>
+    <string name="tv_track_unsupported_label">%1$s · پشتیبانی نمی‌شود</string>
+    <string name="tv_subtitle_unavailable">این ترک زیرنویس قابل انتخاب نیست.</string>
+</resources>

@@ -22,6 +22,11 @@ class AdminDashboardFragment : AdminFragment(R.layout.fragment_admin_dashboard) 
     }
 
     private fun setupButtonListeners() {
+        binding.btnMediaServer.setOnClickListener {
+            com.example.kelkin.utils.showMediaServerSettings(requireContext()) {
+                android.widget.Toast.makeText(context, "تنظیمات اتصال روی این دستگاه ذخیره شد", android.widget.Toast.LENGTH_SHORT).show()
+            }
+        }
         binding.btnAdminBack.setOnClickListener {
             findNavController().popBackStack(R.id.settingsFragment, false)
         }

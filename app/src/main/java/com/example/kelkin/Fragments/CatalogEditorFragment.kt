@@ -22,6 +22,7 @@ open class CatalogEditorFragment(private val series: Boolean) : AdminFragment(R.
     private val languages = linkedMapOf<String, String>()
     private val qualities = linkedMapOf<String, String>()
     private var currentDialog: AlertDialog? = null
+    private var subtitleDialog: AlertDialog? = null
     private lateinit var adapter: AdminItemAdapter
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         val ui = FragmentMovieListBinding.bind(view).also { binding = it }
@@ -89,6 +90,15 @@ open class CatalogEditorFragment(private val series: Boolean) : AdminFragment(R.
         val category = view.findViewById<TextView>(R.id.btnCategoryDropdown)
         val language = view.findViewById<TextView>(R.id.btnLanguageDropdown)
         val quality = view.findViewById<TextView>(R.id.btnQualityDropdown)
+        val sharedSubtitle = view.findViewById<EditText>(R.id.edtSharedSubtitleUrl)
+        val chooseSubtitle = view.findViewById<Button>(R.id.btnChooseSharedSubtitle)
+        sharedSubtitle?.setText(data["subtitleUrl"]?.toString().orEmpty())
+        chooseSubtitle?.setOnClickListener {
+            subtitleDialog?.dismiss()
+            subtitleDialog = showServerSubtitlePicker(requireContext(), viewLifecycleOwner.lifecycleScope,
+                ServerSubtitleLibrary(requireContext()), "", { isAdded && currentDialog?.isShowing == true && AdminSession.isAuthorized },
+                registerOnly = { entry -> sharedSubtitle?.setText(MediaServerSettings(requireContext()).canonical(entry.url)) }, selected = {})
+        }
         view.findViewById<TextView>(R.id.txtGeneratedId)?.text = key ?: "شناسه هنگام ذخیره ایجاد می‌شود"
         name.setText(data["name_fa"]?.toString().orEmpty()); description.setText(data["description_fa"]?.toString().orEmpty())
         tmdb.setText(data["tmdb_id"]?.toString().orEmpty()); url?.setText(data["videoUrl1"]?.toString().orEmpty())
@@ -107,15 +117,25 @@ open class CatalogEditorFragment(private val series: Boolean) : AdminFragment(R.
             .setView(view).setPositiveButton("ذخیره", null).setNegativeButton("انصراف", null)
         if (series && key != null) builder.setNeutralButton("مدیریت فصل و قسمت", null)
         val dialog = builder.create().also { currentDialog = it }
+        dialog.setOnDismissListener { subtitleDialog?.dismiss(); subtitleDialog = null }
         dialog.show()
         if (series && key != null) dialog.getButton(AlertDialog.BUTTON_NEUTRAL).setOnClickListener { dialog.dismiss(); manageEpisodes(key) }
         dialog.installValidatedSave(validate = {
             name.requireText("نام عنوان را وارد کنید") && tmdb.optionalTmdbId() && (series || url.requireStreamUrl()) &&
-                if (categoryCode == 0L) { category.error = "دسته‌بندی را انتخاب کنید"; false } else true
+                (if (categoryCode == 0L) { category.error = "دسته‌بندی را انتخاب کنید"; false } else true) &&
+                (series || sharedSubtitle.text.isNullOrBlank() ||
+                    (StreamUrls.isValid(sharedSubtitle.text.toString().trim()) &&
+                        runCatching { java.net.URI(sharedSubtitle.text.toString().trim()).path.endsWith(".srt", ignoreCase = true) }.getOrDefault(false)) ||
+                    run { sharedSubtitle.error = "لینک مستقیم فایل SRT معتبر وارد کنید"; sharedSubtitle.requestFocus(); false })
         }) { done ->
             val updates = mapOf<String, Any>("name_fa" to name.text.toString().trim(), "description_fa" to description.text.toString().trim(),
                 "tmdb_id" to tmdb.text.toString().trim(), "category" to categoryCode, "language" to languageCode, "quality" to qualityCode)
-                .toMutableMap().apply { if (!series) put("videoUrl1", url.text.toString().trim()) }
+                .toMutableMap().apply {
+                    if (!series) {
+                        put("videoUrl1", url.text.toString().trim())
+                        put("subtitleUrl", MediaServerSettings(requireContext()).canonical(sharedSubtitle.text.toString().trim()))
+                    }
+                }
             val onResult: (String?) -> Unit = { savedKey ->
                 done(savedKey != null)
                 if (isAdded) {
@@ -200,5 +220,5 @@ open class CatalogEditorFragment(private val series: Boolean) : AdminFragment(R.
         }
         season.requestFocus()
     }
-    override fun onDestroyView() { currentDialog?.dismiss(); currentDialog = null; binding = null; super.onDestroyView() }
+    override fun onDestroyView() { subtitleDialog?.dismiss(); subtitleDialog = null; currentDialog?.dismiss(); currentDialog = null; binding = null; super.onDestroyView() }
 }

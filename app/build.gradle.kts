@@ -27,8 +27,8 @@ android {
         applicationId = "com.example.kelkin"
         minSdk = 23
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.80"
+        versionCode = 4
+        versionName = "1.83"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
     }

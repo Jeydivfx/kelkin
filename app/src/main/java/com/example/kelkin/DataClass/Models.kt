@@ -91,7 +91,8 @@ data class Movie(
     var contentType: String = "movie",
     var remoteKey: String = "",
     var seasonKey: String = "",
-    var episodeKey: String = ""
+    var episodeKey: String = "",
+    var subtitleUrl: String = ""
 ) : Serializable {
     constructor() : this(0, "", "", 0, "", "", "", 0, 0, 0.0, "", "")
 }

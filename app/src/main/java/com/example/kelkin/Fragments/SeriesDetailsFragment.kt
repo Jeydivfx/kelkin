@@ -14,10 +14,13 @@ import android.text.style.ForegroundColorSpan
 import android.text.style.StyleSpan
 import android.util.Log
 import android.view.View
+import android.widget.ArrayAdapter
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.core.content.ContextCompat
+import androidx.core.view.doOnNextLayout
+import androidx.appcompat.widget.ListPopupWindow
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
@@ -48,6 +51,7 @@ class SeriesDetailsFragment : Fragment(R.layout.fragment_series_details) {
     private var selectedSeasonKey = ""
     private lateinit var focusMemory: RecyclerFocusMemory
     private var currentBackdropPath: String = ""
+    private var seasonPopup: ListPopupWindow? = null
     private val binding get() = _binding!!
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -96,7 +100,7 @@ class SeriesDetailsFragment : Fragment(R.layout.fragment_series_details) {
                 if (isBookmarked) R.drawable.ic_detail_added else R.drawable.ic_detail_add
             } else if (isBookmarked) R.drawable.ic_bookmark_filled else R.drawable.ic_bookmark
             binding.btnBookmarkSeries.setIconResource(iconRes)
-            if (com.example.kelkin.BuildConfig.IS_TV) binding.btnBookmarkSeries.text = if (isBookmarked) "حذف از لیست" else "افزودن به لیست"
+            if (com.example.kelkin.BuildConfig.IS_TV) binding.btnBookmarkSeries.text = if (isBookmarked) "در لیست" else "لیست من"
         }
 
         val isInitialBookmarked = viewModel.isInMyList(dummyMovieForBookmark)
@@ -118,8 +122,14 @@ class SeriesDetailsFragment : Fragment(R.layout.fragment_series_details) {
 
     @SuppressLint("ResourceType")
     private fun setupSeasonsButtonsAndEpisodes(series: Series) {
+        val isTv = com.example.kelkin.BuildConfig.IS_TV
+        val seasonButton = if (isTv) view?.findViewById<MaterialButton>(R.id.btnSelectSeriesSeason) else null
         val seasonKeys = series.seasons.keys.sortedBy { it.toIntOrNull() ?: Int.MAX_VALUE }
         if (seasonKeys.isEmpty()) {
+            if (isTv) {
+                binding.btnContinueSeries.visibility = View.GONE
+                seasonButton?.visibility = View.GONE
+            }
             binding.episodeSectionTitle.text = "هنوز قسمتی برای این سریال ثبت نشده است."
             return
         }
@@ -129,12 +139,15 @@ class SeriesDetailsFragment : Fragment(R.layout.fragment_series_details) {
         val layoutManager = LinearLayoutManager(requireContext(), LinearLayoutManager.HORIZONTAL, false)
         binding.rvEpisodes.layoutManager = layoutManager
 
+        fun sortedEpisodes(seasonKey: String) = series.seasons[seasonKey].orEmpty().entries
+            .sortedBy { it.key.removePrefix("ep").toIntOrNull() ?: Int.MAX_VALUE }
+
         fun updateEpisodes(seasonKey: String) {
             val episodesMap = series.seasons[seasonKey] ?: emptyMap()
             binding.episodeSectionTitle.text = if (episodesMap.isEmpty()) "این فصل هنوز قسمتی ندارد." else getString(R.string.title_episodes)
 
             // مرتب‌سازی صعودی دقیق از قسمت ۱ به بعد
-            val episodeList = episodesMap.entries.sortedBy { it.key.replace("ep", "").toIntOrNull() ?: 0 }
+            val episodeList = sortedEpisodes(seasonKey)
 
             val adapter = EpisodesAdapter(episodeList, currentBackdropPath) { episodeTitle, videoUrl ->
                 launchPlayer(series, videoUrl, episodeTitle)
@@ -143,6 +156,75 @@ class SeriesDetailsFragment : Fragment(R.layout.fragment_series_details) {
 
             // تضمین شروع از اولین کارت (قسمت اول)
             if (binding.rvEpisodes.hasFocus()) binding.rvEpisodes.scrollToPosition(0)
+        }
+
+        if (isTv && seasonButton != null) {
+            fun seasonLabel(key: String) = "فصل ${(key.toIntOrNull()?.toString() ?: key).toPersianDigits()}"
+            fun selectSeason(key: String) {
+                selectedSeasonKey = key
+                seasonButton.text = "${seasonLabel(key)} ▾"
+                findNavController().currentBackStackEntry?.savedStateHandle?.set("selected_season", key)
+                updateEpisodes(key)
+            }
+            selectSeason(selectedSeasonKey)
+            focusMemory.track(binding.rvEpisodes)
+            seasonButton.setOnClickListener {
+                seasonPopup?.dismiss()
+                val menu = ListPopupWindow(requireContext()).apply {
+                    anchorView = seasonButton
+                    width = 150.dpToPx(requireContext())
+                    setDropDownGravity(android.view.Gravity.RIGHT)
+                    isModal = true
+                    setAdapter(ArrayAdapter(requireContext(), android.R.layout.simple_list_item_1, seasonKeys.map(::seasonLabel)))
+                    setOnItemClickListener { _, _, position, _ ->
+                        dismiss()
+                        val key = seasonKeys[position]
+                        selectSeason(key)
+                        val episodes = binding.rvEpisodes
+                        if ((episodes.adapter?.itemCount ?: 0) > 0) {
+                            episodes.scrollToPosition(0)
+                            episodes.doOnNextLayout {
+                                if (_binding?.rvEpisodes === episodes && selectedSeasonKey == key) {
+                                    episodes.findViewHolderForAdapterPosition(0)?.itemView?.requestFocus()
+                                }
+                            }
+                        } else focusMemory.restoreAfterRemoval(episodes)
+                    }
+                }
+                seasonPopup = menu
+                menu.show()
+                menu.setSelection(seasonKeys.indexOf(selectedSeasonKey))
+            }
+            val firstPlayable = seasonKeys.firstNotNullOfOrNull { key ->
+                sortedEpisodes(key).firstOrNull { it.value.isNotBlank() }?.let { key to it }
+            }
+            viewModel.continueWatchingList.observe(viewLifecycleOwner) { history ->
+                val saved = history.orEmpty().firstOrNull {
+                    it.identity() == series.identity() && !series.seasons[it.seasonKey]?.get(it.episodeKey).isNullOrBlank()
+                }
+                binding.btnContinueSeries.apply {
+                    isEnabled = firstPlayable != null
+                    text = if (saved == null) "شروع تماشا" else {
+                        val episode = saved.episodeKey.removePrefix("ep")
+                        val title = "ادامهٔ تماشا\n"
+                        val detail = "${seasonLabel(saved.seasonKey)}، قسمت ${(episode.toIntOrNull()?.toString() ?: episode).toPersianDigits()}"
+                        SpannableString(title + detail).apply {
+                            setSpan(android.text.style.RelativeSizeSpan(0.8f), title.length, length, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+                        }
+                    }
+                    setOnClickListener {
+                        if (saved != null) {
+                            val url = series.seasons.getValue(saved.seasonKey).getValue(saved.episodeKey)
+                            if (selectedSeasonKey != saved.seasonKey) selectSeason(saved.seasonKey)
+                            launchPlayer(series, url, saved.episodeKey, saved.lastPosition)
+                        } else firstPlayable?.let { (key, episode) ->
+                            if (selectedSeasonKey != key) selectSeason(key)
+                            launchPlayer(series, episode.value, episode.key)
+                        }
+                    }
+                }
+            }
+            return
         }
 
         val container = binding.layoutSeasonButtonsContainer
@@ -304,6 +386,8 @@ class SeriesDetailsFragment : Fragment(R.layout.fragment_series_details) {
     }
 
     override fun onDestroyView() {
+        seasonPopup?.dismiss()
+        seasonPopup = null
         super.onDestroyView()
         _binding = null
     }

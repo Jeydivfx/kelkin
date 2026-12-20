@@ -10,7 +10,7 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME
 
     companion object {
         private const val DATABASE_NAME = "kelkin.db"
-        private const val DATABASE_VERSION = 8
+        private const val DATABASE_VERSION = 9
         const val TABLE_MOVIES = "movies"
         const val TABLE_CHANNELS = "channels"
         const val TABLE_CATEGORIES = "categories"
@@ -34,7 +34,7 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME
         // repaired column-by-column, rather than dropping users' cached data.
         createMissingTables(db)
         val columns = mapOf(
-            "movies" to mapOf("remoteKey" to "TEXT DEFAULT ''", "posterUrl" to "TEXT DEFAULT ''", "lastPosition" to "INTEGER DEFAULT 0", "totalDuration" to "INTEGER DEFAULT 0", "voteAverage" to "REAL DEFAULT 0", "language" to "TEXT DEFAULT ''", "quality" to "TEXT DEFAULT ''"),
+            "movies" to mapOf("subtitleUrl" to "TEXT DEFAULT ''", "remoteKey" to "TEXT DEFAULT ''", "posterUrl" to "TEXT DEFAULT ''", "lastPosition" to "INTEGER DEFAULT 0", "totalDuration" to "INTEGER DEFAULT 0", "voteAverage" to "REAL DEFAULT 0", "language" to "TEXT DEFAULT ''", "quality" to "TEXT DEFAULT ''"),
             "series" to mapOf("remoteKey" to "TEXT DEFAULT ''", "posterUrl" to "TEXT DEFAULT ''", "seasons_json" to "TEXT DEFAULT '{}'", "lastPosition" to "INTEGER DEFAULT 0", "totalDuration" to "INTEGER DEFAULT 0", "voteAverage" to "REAL DEFAULT 0", "language" to "TEXT DEFAULT ''", "quality" to "TEXT DEFAULT ''"),
             "channels" to mapOf("source" to "TEXT DEFAULT ''")
         )
@@ -83,7 +83,8 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME
                 voteAverage INTEGER,
                 language TEXT,
                 quality TEXT,
-                remoteKey TEXT DEFAULT ''
+                remoteKey TEXT DEFAULT '',
+                subtitleUrl TEXT DEFAULT ''
             )
         """.trimIndent())
 
@@ -169,7 +170,7 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME
                         lastPosition = cursor.getLong(lastPosIndex),
                         totalDuration = cursor.getLong(totalDurIndex),
                         language = cursor.getString(languageIndex) ?: "",
-                        quality = cursor.getString(qualityIndex) ?: ""
+                        quality = cursor.getString(qualityIndex) ?: "", subtitleUrl = cursor.getString(cursor.getColumnIndexOrThrow("subtitleUrl")) ?: ""
                     )
                     movieList.add(movie)
                 } while (cursor.moveToNext())

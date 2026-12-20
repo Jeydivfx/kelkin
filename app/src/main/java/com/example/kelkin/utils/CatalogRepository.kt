@@ -222,6 +222,7 @@ class CatalogRepository private constructor(private val application: Application
                         category = cursor.getLong(categoryCol),
                         tmdb_id = cursor.getString(tmdbCol) ?: "",
                         videoUrl1 = cursor.getString(videoCol) ?: "",
+                        subtitleUrl = cursor.getString(cursor.getColumnIndexOrThrow("subtitleUrl")) ?: "",
                         posterUrl = cursor.getString(posterCol) ?: "",
                         lastPosition = cursor.getLong(lastPosCol),
                         totalDuration = cursor.getLong(durationCol),
@@ -328,6 +329,7 @@ class CatalogRepository private constructor(private val application: Application
                                 put("tmdb_id", child.child("tmdb_id").value?.toString() ?: "")
                                 put("description_fa", child.child("description_fa").value?.toString() ?: "")
                                 put("videoUrl1", child.child("videoUrl1").value?.toString() ?: "")
+                                put("subtitleUrl", child.child("subtitleUrl").value?.toString().orEmpty())
                                 put("language", child.child("language").value?.toString() ?: "")
                                 put("quality", child.child("quality").value?.toString() ?: "")
                             }

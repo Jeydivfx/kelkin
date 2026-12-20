@@ -127,5 +127,7 @@
             android:textSize="15sp"
             android:textDirection="rtl" />
 
-    </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="زیرنویس فارسی · اختیاری، برای همهٔ دستگاه‌ها" android:textColor="@color/text_white" android:textSize="14sp" />
+        <EditText android:id="@+id/edtSharedSubtitleUrl" android:layout_width="match_parent" android:layout_height="48dp" android:hint="لینک SRT (برای حذف، خالی بگذارید)" android:inputType="textUri" android:singleLine="true" android:textColor="@color/text_white" android:textColorHint="@color/text_gray" />
+        <Button android:id="@+id/btnChooseSharedSubtitle" android:layout_width="match_parent" android:layout_height="48dp" android:text="انتخاب از پوشهٔ زیرنویس سرور" android:background="@drawable/sl_button_high_contrast" android:backgroundTint="@null" android:textColor="@color/sl_text_high_contrast" /></LinearLayout>
 </ScrollView>
